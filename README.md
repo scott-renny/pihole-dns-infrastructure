@@ -10,32 +10,15 @@
 
 </div>
 
-[Enterprise DNS Filtering with Pi-hole, Docker & Ubuntu Server](#enterprise-dns-filtering-with-pi-hole-docker--ubuntu-server) · [Project Overview](#project-overview) · [Project at a Glance](#project-at-a-glance) · [Architecture](#architecture) · [Engineering Decisions](#engineering-decisions) · [Key Accomplishments](#key-accomplishments)
+[DNS Filtering with Pi-hole, Docker & Ubuntu Server](#dns-filtering-with-pi-hole-docker--ubuntu-server) · [Project Overview](#project-overview) · [Project at a Glance](#project-at-a-glance) · [Architecture](#architecture) · [Engineering Decisions](#engineering-decisions) · [Key Accomplishments](#key-accomplishments)
 
 ---
 
-## Enterprise DNS Filtering with Pi-hole, Docker & Ubuntu Server
+## DNS Filtering with Pi-hole, Docker & Ubuntu Server
 
-> [!IMPORTANT]
-> ### 📦 Legacy Engineering Portfolio Project
+> **Historical engineering record.** I integrated containerized DNS filtering into an existing Ubuntu security stack rather than starting with a clean server. The record covers DNSSEC, six deployment issues and reusable setup automation.
 >
-> This repository documents one of the infrastructure engineering projects I completed while developing my home lab.
->
-> Rather than deleting or replacing it, I have intentionally preserved it as part of my **Legacy Project Archive** to document my growth as an infrastructure and cybersecurity engineer.
->
-> This project demonstrates the deployment of a Docker-based Pi-hole DNS sinkhole integrated into an existing Ubuntu Server already hosting Wazuh SIEM, ModSecurity, and Nginx.
->
-> Every troubleshooting step, deployment issue, engineering decision, and lesson learned has been preserved to document the engineering process—not just the finished solution.
->
-> My current engineering efforts are focused on:
->
-> - 🛡️ Cyber Operations Center Engineering Program *(Flagship Project)*
-> - 🏗️ Project Atlas
-> - 📡 [NET-WATCH](https://github.com/scott-renny/netwatch)
-> - 🪖 [Project Hermes](https://github.com/scott-renny/project-hermes)
-> - 🐺 [Project Cerberus](https://github.com/scott-renny/project-cerberus-build)
-> - ⚔️ [Project Ares](https://github.com/scott-renny/project_ares)
-> - ☀️ [Project Apollo](https://github.com/scott-renny/project-apollo)
+> Current work: [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Portfolio](https://scott-renny.github.io/) · [Legacy index](https://github.com/scott-renny/legacy-project-archive). Original evidence is retained; configurations and results are not current deployment guidance.
 
 ---
 
