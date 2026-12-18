@@ -177,13 +177,9 @@ These repositories represent the foundation upon which my current engineering po
 
 # Current Engineering Focus
 
-- 🛡️ Cyber Operations Center Engineering Program *(Flagship Project)*
-- 🏗️ Project Atlas
-- 📡 [NET-WATCH](https://github.com/scott-renny/netwatch)
-- 🪖 [Project Hermes](https://github.com/scott-renny/project-hermes)
-- 🐺 [Project Cerberus](https://github.com/scott-renny/project-cerberus-build)
-- ⚔️ [Project Ares](https://github.com/scott-renny/project_ares)
-- ☀️ [Project Apollo](https://github.com/scott-renny/project-apollo)
+Current projects and lab definitions are indexed in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) and the [engineering portfolio](https://scott-renny.github.io/). The original [COC program](https://github.com/scott-renny/cyber-operations-center-engineering-program), [NET-WATCH](https://github.com/scott-renny/netwatch) and [Project Hermes](https://github.com/scott-renny/project-hermes) remain historical records. Active successor work is organized in [MAIN-01](https://github.com/scott-renny/darkstar-main-01), [LT-01](https://github.com/scott-renny/darkstar-lt-01), [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo) and the other owning domain repositories; see [planned HOST-01 scope](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md). No historical deployment or assurance transfers automatically.
+
+Current network policy and DNS changes remain governed by DARKSTAR-NET and approved isolation and rollback gates.
 
 # License
 
