@@ -192,3 +192,7 @@ MIT License
 **Security+ Certified • Cybersecurity and Infrastructure Engineering**
 
 *"Building enterprise infrastructure one project at a time while continuously learning, improving, and documenting the journey."*
+
+## December 22, 2026 — current service reference
+
+This repository remains a historical project. The separate production Pi-hole service on Atlas was updated to 2026.12.0, with all 19 local DNS records preserved, 12/12 server-side DNS queries across both supported transports and listener paths passed, and an actual blocklist response verified. Retained as a live dependency. See [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md); this does not reactivate the original deployment guide or establish independent recovery.
